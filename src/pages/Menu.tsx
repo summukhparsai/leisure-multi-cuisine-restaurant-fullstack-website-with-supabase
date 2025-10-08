@@ -5,6 +5,11 @@ import { Navbar } from "@/components/Navbar";
 import { toast } from "sonner";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { useNavigate } from "react-router-dom";
+import butterChicken from "@/assets/butter-chicken.jpg";
+import paneerTikka from "@/assets/paneer-tikka.jpg";
+import biryani from "@/assets/biryani.jpg";
+import naan from "@/assets/naan.jpg";
+import gulabJamun from "@/assets/gulab-jamun.jpg";
 
 interface MenuItem {
   id: string;
@@ -129,12 +134,12 @@ const Menu = () => {
 
   const getImageForItem = (name: string) => {
     const lowerName = name.toLowerCase();
-    if (lowerName.includes("butter chicken")) return "/src/assets/butter-chicken.jpg";
-    if (lowerName.includes("paneer tikka")) return "/src/assets/paneer-tikka.jpg";
-    if (lowerName.includes("biryani")) return "/src/assets/biryani.jpg";
-    if (lowerName.includes("naan")) return "/src/assets/naan.jpg";
-    if (lowerName.includes("gulab")) return "/src/assets/gulab-jamun.jpg";
-    return null;
+    if (lowerName.includes("butter chicken")) return butterChicken;
+    if (lowerName.includes("paneer tikka")) return paneerTikka;
+    if (lowerName.includes("biryani")) return biryani;
+    if (lowerName.includes("naan")) return naan;
+    if (lowerName.includes("gulab")) return gulabJamun;
+    return undefined;
   };
 
   if (loading) {
